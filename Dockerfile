@@ -1,0 +1,7 @@
+FROM nginx:alpine
+
+# Copy static assets to Nginx html directory
+COPY . /usr/share/nginx/html
+
+# Expose port 80 (internal to container)
+EXPOSE 80

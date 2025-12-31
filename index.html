@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redact | Secure Local PDF Privacy</title>
+    <meta name="description"
+        content="Redact PDFs instantly in your browser. 100% local processing, no servers, privacy-first pattern matching for sensitive data.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="noise-overlay"></div>
+
+    <nav class="navbar">
+        <div class="logo">REDACT<span class="blink">_</span></div>
+        <div class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#how-it-works">How it Works</a>
+            <a href="#pricing">Pricing</a>
+            <a href="https://redact.suyss.com" class="btn-primary">Launch App</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="badge">Server-Free Privacy</div>
+            <h1>Make Your Data <span class="redacted-text-anim">Invisible</span></h1>
+            <p class="hero-sub">
+                Securely mask sensitive patterns in your PDFs instantly.
+                <span class="highlight">100% Local Browser Processing.</span>
+                Your files never leave your device.
+            </p>
+            <div class="cta-group">
+                <a href="https://redact.suyss.com" class="btn-primary large">Start Redacting</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="document-preview">
+                <div class="doc-line short"></div>
+                <div class="doc-line"></div>
+                <div class="doc-line redacted"></div>
+                <div class="doc-line"></div>
+                <div class="doc-line short"></div>
+                <div class="doc-line redacted"></div>
+                <div class="floating-shield">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 22C12 22 20 18 20 12V5L12 2L4 5V12C4 18 12 22 12 22Z" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <div class="section-header">
+            <h2>Why Redact?</h2>
+            <p>Built for paranoia. Designed for speed.</p>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <div class="icon-box">🔒</div>
+                <h3>Local-First Core</h3>
+                <p>Zero data transfer. Your PDF files are processed directly in your browser's memory using WebAssembly.
+                    No uploads, no cloud retention.</p>
+            </div>
+            <div class="card">
+                <div class="icon-box">🎯</div>
+                <h3>Smart Pattern Matching</h3>
+                <p>Define custom regex patterns or use our presets to instantly scrub SSNs, emails, and credit card
+                    numbers across thousands of pages.</p>
+            </div>
+            <div class="card">
+                <div class="icon-box">🤖</div>
+                <h3>AI-Ready Outputs</h3>
+                <p>Clean your documents before sharing with third-party AI tools. Sanitize sensitive data while keeping
+                    the context intact for analysis.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="how-it-works">
+        <div class="split-layout">
+            <div class="content-side">
+                <h2>Total Control Steps</h2>
+                <ul class="steps-list">
+                    <li class="step-item active" data-step="1">
+                        <span class="step-num">01</span>
+                        <div class="step-details">
+                            <h3>Drop & Load</h3>
+                            <p>Drag your PDF into the secure zone. Parsing happens instantly on your GPU/CPU.</p>
+                        </div>
+                    </li>
+                    <li class="step-item" data-step="2">
+                        <span class="step-num">02</span>
+                        <div class="step-details">
+                            <h3>Define Targets</h3>
+                            <p>Select what to hide: Names, Dates, or Custom Regex Patterns.</p>
+                        </div>
+                    </li>
+                    <li class="step-item" data-step="3">
+                        <span class="step-num">03</span>
+                        <div class="step-details">
+                            <h3>Export Safe Copy</h3>
+                            <p>Download your sanitized file. The original remains untouched.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="visual-side" id="step-visual">
+                <!-- Visuals injected by JS based on step -->
+                <div class="visual-placeholder">Waiting for input...</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+        <div class="section-header">
+            <h2>Simple, Transparent Pricing</h2>
+            <p>Choose the plan that fits your redaction needs.</p>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <div class="plan-name">Starter</div>
+                <div class="price">$4.99<span>/mo</span></div>
+                <ul class="features-list">
+                    <li>50 Documents / month</li>
+                    <li>Basic Pattern Matching</li>
+                    <li>Standard Support</li>
+                </ul>
+                <a href="https://redact.suyss.com" class="btn-secondary full-width">Get Started</a>
+            </div>
+            <div class="pricing-card">
+                <div class="plan-name">Lite</div>
+                <div class="price">$9.99<span>/mo</span></div>
+                <ul class="features-list">
+                    <li>100 Documents / month</li>
+                    <li>Advanced Regex</li>
+                    <li>Priority Processing</li>
+                </ul>
+                <a href="https://redact.suyss.com" class="btn-secondary full-width">Get Started</a>
+            </div>
+            <div class="pricing-card popular">
+                <div class="popular-badge">Most Popular</div>
+                <div class="plan-name">Pro</div>
+                <div class="price">$19.99<span>/mo</span></div>
+                <ul class="features-list">
+                    <li>1,000 Documents / month</li>
+                    <li>All Presets Included</li>
+                    <li>Bulk Processing</li>
+                    <li>Priority Support</li>
+                </ul>
+                <a href="https://redact.suyss.com" class="btn-primary full-width">Get Started</a>
+            </div>
+            <div class="pricing-card">
+                <div class="plan-name">Enterprise</div>
+                <div class="price">$49.99<span>/mo</span></div>
+                <ul class="features-list">
+                    <li>Unlimited Documents</li>
+                    <li>Custom Patterns</li>
+                    <li>API Access</li>
+                    <li>Dedicated Support</li>
+                </ul>
+                <a href="https://redact.suyss.com" class="btn-secondary full-width">Contact Sales</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="brand">
+                <h4>REDACT</h4>
+                <p>Open source privacy tools for the modern web.</p>
+            </div>
+            <div class="links-group">
+                <h5>Product</h5>
+                <a href="https://github.com/probasse/redact-suyss">Github/Support</a>
+                <a href="https://github.com/probasse/redact-suyss">Documentation</a>
+            </div>
+            <div class="links-group">
+                <h5>More from Suyss</h5>
+                <a href="https://fplan.suyss.com">Financial Planner</a>
+                <a href="https://rn.suyss.com">Notes & Reminders</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2025 Redact. All rights reserved. System Status: <span class="status-indicator">Online</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
