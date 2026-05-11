@@ -5,9 +5,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const visualContainer = document.getElementById('step-visual');
     
     const visuals = {
-        1: '<div class="visual-content">📄 <br>PDF Loaded</div>',
-        2: '<div class="visual-content" style="color:var(--accent)">[ REDACTED ] <br>Pattern Matched</div>',
-        3: '<div class="visual-content">⬇️ <br>Download Safe file</div>'
+        1: '<div class="visual-content">💰 <br>Launch Planner</div>',
+        2: '<div class="visual-content" style="color:var(--accent)">🔒 <br>100% Local Data</div>',
+        3: '<div class="visual-content">🚀 <br>Unlock Premium</div>'
     };
 
     function setActiveStep(stepNum) {
